@@ -176,10 +176,10 @@ _Add screenshots of the application here._
 
 # 👨‍💻 Author
 
-**Anant Gangwar**
+**ABHIRAM JONNALAGADDA**
 
 GitHub:
-https://github.com/Anant-06
+https://github.com/CodeWithAbhiram07
 
 ---
 
